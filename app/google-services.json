@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "486364987918",
+    "firebase_url": "https://ev-thenderboltz-default-rtdb.firebaseio.com",
+    "project_id": "ev-thenderboltz",
+    "storage_bucket": "ev-thenderboltz.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:486364987918:android:6f5e9bbc765c25a54af25f",
+        "android_client_info": {
+          "package_name": "com.example.thunderboltz"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBjHHNcEH00v7XEmwYC1Hl_gBxupH3LmNI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:486364987918:android:6f4222ad499958f94af25f",
+        "android_client_info": {
+          "package_name": "com.example.thunderboltzapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBjHHNcEH00v7XEmwYC1Hl_gBxupH3LmNI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
